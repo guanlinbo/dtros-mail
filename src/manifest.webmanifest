@@ -1,0 +1,10 @@
+{
+  "name": "DTROS Mail",
+  "short_name": "Mail",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1a73e8",
+  "background_color": "#f6f8fc",
+  "icons": [{"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

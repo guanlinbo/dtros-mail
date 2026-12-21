@@ -1,0 +1,10 @@
+/dist/
+__pycache__/
+*.py[cod]
+.env*
+*.db
+*.sqlite*
+*.key
+*.pem
+node_modules/
+.DS_Store
