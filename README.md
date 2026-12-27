@@ -4,6 +4,20 @@
 
 [快速体验](#快速体验) · [部署](#部署到自己的服务器) · [测试](#开发与测试) · [MIT 许可证](LICENSE)
 
+## 预览
+
+### 收件箱
+
+![DTROS Mail 收件箱](docs/preview-inbox.png)
+
+### 会话阅读
+
+![DTROS Mail 会话阅读](docs/preview-thread.png)
+
+### 管理后台
+
+![DTROS Mail 管理后台](docs/preview-admin.png)
+
 ## 快速体验
 
 安装 Python 3.10 或更高版本，下载并解压[源码包](https://github.com/guanlinbo/dtros-mail/archive/refs/heads/main.zip)，在解压后的项目目录运行下面的命令。也可以使用 Git 下载。

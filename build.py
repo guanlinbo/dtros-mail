@@ -9,7 +9,7 @@ src = root / 'src'
 out = root / 'dist'
 out.mkdir(exist_ok=True)
 files = ['index.html', 'icon.svg', 'manifest.webmanifest', 'sw.js', 'login.js',
-         'app.css', 'app.js', 'chunk-admin.js', 'chunk-calendar.js', 'chunk-contacts.js']
+         'app.css', 'app.js', 'chunk-admin.js', 'chunk-admin.css', 'chunk-calendar.js', 'chunk-contacts.js']
 data = {name: (src / name).read_bytes() for name in files}
 version = hashlib.sha256(b'\0'.join(data.values())).hexdigest()[:16]
 for name, raw in data.items():

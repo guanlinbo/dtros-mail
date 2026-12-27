@@ -5,7 +5,7 @@ self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.
 self.addEventListener('fetch',e=>{
   const u=new URL(e.request.url);
   if(e.request.method!=='GET'||u.origin!==location.origin)return;
-  if(u.pathname.startsWith('/jmap')||u.pathname.startsWith('/dtros-google')||u.pathname.startsWith('/bulwark')||u.pathname.startsWith('/extra')||u.pathname.startsWith('/t/')||u.pathname.startsWith('/f/')||u.pathname==='/version.json')return;
+  if(u.pathname.startsWith('/jmap')||u.pathname.startsWith('/google-oauth')||u.pathname.startsWith('/bulwark')||u.pathname.startsWith('/extra')||u.pathname.startsWith('/t/')||u.pathname.startsWith('/f/')||u.pathname==='/version.json')return;
   if(e.request.mode==='navigate'||u.pathname==='/'||u.pathname==='/index.html'||u.pathname==='/sw.js'){
     e.respondWith(fetch(e.request,{cache:'no-store'}).then(r=>{if(u.pathname==='/'||u.pathname==='/index.html'){const c=r.clone();caches.open(CACHE).then(x=>x.put('/index.html',c))}return r})
       .catch(()=>caches.match('/index.html')));
